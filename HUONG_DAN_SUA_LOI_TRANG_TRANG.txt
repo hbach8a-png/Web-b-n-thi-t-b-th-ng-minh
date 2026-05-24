@@ -1,0 +1,28 @@
+CACH SUA LOI TRANG TRANG
+
+1. Xoa thu muc cu trong htdocs, vi du:
+   C:/xampp/htdocs/mvc-oop-basic
+
+2. Giai nen file zip moi nay vao htdocs.
+   Dam bao duong dan la:
+   C:/xampp/htdocs/mvc-oop-basic/index.php
+
+3. Vao phpMyAdmin import lai file:
+   database/project1_shop_full.sql
+
+4. Mo trinh duyet:
+   http://localhost/mvc-oop-basic/?act=debug
+
+5. Neu debug hien tat ca OK, test tiep:
+   http://localhost/mvc-oop-basic/?act=products
+   http://localhost/mvc-oop-basic/?act=login
+
+6. Dang nhap admin:
+   admin@gmail.com / 123456
+
+7. Neu van loi, trang se khong con trang tinh nua ma se hien noi dung loi.
+   Hay chup man hinh loi do gui lai de sua tiep.
+
+Luu y:
+- Ban v3 da tu dong nhan BASE_URL theo ten thu muc, khong bi lech neu ban doi ten folder.
+- Ban v3 bat display_errors de khong bi trang tinh khi PHP loi.
